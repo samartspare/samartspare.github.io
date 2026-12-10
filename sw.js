@@ -1,5 +1,5 @@
 // เก็บไฟล์หน้าแอปไว้ในเครื่อง เปิดครั้งต่อไปได้ทันที ข้อมูลอุปกรณ์ไม่ผ่านไฟล์นี้ (ไปที่ Apps Script ตรง)
-const V = 'spare-v1';
+const V = 'spare-v2';
 const SHELL = ['./', 'index.html', 'config.js', 'zxing.min.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(V).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
