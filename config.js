@@ -1,2 +1,2 @@
-// ใส่ลิงก์ /exec ของ API (Apps Script โปรเจกต์ใหม่) ระหว่างเครื่องหมาย '...'
-window.SPARE_API = 'https://script.google.com/macros/s/ใส่_ID_ของ_API/exec';
+// ลิงก์ /exec ของ API (Apps Script โปรเจกต์ spare-api)
+window.SPARE_API = 'https://script.google.com/macros/s/AKfycbzRuPtEdQ2oH3W8VVr8mo3OLCwL7p7COJ46ZQ-g9lM3AM-0jaYvMVzwvI618ziXnuw/exec';
